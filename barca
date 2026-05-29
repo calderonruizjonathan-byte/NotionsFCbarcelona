@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fichajes del FC Barcelona</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:#f4f4f4;
+            color:#222;
+            line-height:1.8;
+        }
+
+        header{
+            background: linear-gradient(90deg,#004d98,#a50044);
+            color:white;
+            text-align:center;
+            padding:40px 20px;
+        }
+
+        header h1{
+            font-size:45px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:20px;
+        }
+
+        nav{
+            background:#111;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#ffcc00;
+        }
+
+        .contenedor{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:20px;
+        }
+
+        section{
+            background:white;
+            margin-bottom:25px;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#a50044;
+        }
+
+        img{
+            width:100%;
+            max-width:700px;
+            display:block;
+            margin:auto;
+            border-radius:15px;
+        }
+
+        ul li{
+            margin-bottom:10px;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+        .licencia{
+            background:#004d98;
+            padding:15px;
+            border-radius:10px;
+            margin-top:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>El posible fichaje de Gordon y Julián Álvarez al FC Barcelona</h1>
+        <p>Una nueva generación para devolver al Barça a la élite europea</p>
+    </header>
+
+    <nav>
+        <a href="#introduccion">Introducción</a>
+        <a href="#gordon">Anthony Gordon</a>
+        <a href="#julian">Julián Álvarez</a>
+        <a href="#reflexion">Reflexión Ética</a>
+    </nav>
+
+    <div class="contenedor">
+
+        <section id="introduccion">
+
+            <h2>Introducción</h2>
+
+            <p>
+                El FC Barcelona es uno de los clubes más importantes de toda la historia del fútbol.
+                A lo largo de los años ha tenido jugadores legendarios como Lionel Messi,
+                Ronaldinho, Xavi Hernández, Andrés Iniesta y Johan Cruyff, quienes marcaron
+                una época gracias a su talento y estilo de juego.
+            </p>
+
+            <p>
+                Actualmente el club busca volver a competir al más alto nivel europeo y recuperar
+                el protagonismo que tuvo durante muchos años. Debido a esto, han surgido rumores
+                sobre posibles fichajes que podrían ayudar mucho al equipo.
+            </p>
+
+            <p>
+                Dos nombres que han llamado mucho la atención son Anthony Gordon y Julián Álvarez.
+                Ambos futbolistas destacan por su calidad, velocidad, inteligencia y capacidad ofensiva.
+                Muchos aficionados consideran que estos jugadores podrían ser piezas clave para el futuro
+                del Barcelona.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1200&auto=format&fit=crop"
+            alt="Estadio de fútbol">
+
+        </section>
+
+        <section id="gordon">
+
+            <h2>¿Quién es Anthony Gordon?</h2>
+
+            <p>
+                Anthony Gordon es un futbolista inglés conocido por su velocidad,
+                habilidad para regatear y gran intensidad dentro del terreno de juego.
+                Se desempeña principalmente como extremo y es capaz de generar peligro
+                constantemente en ataque.
+            </p>
+
+            <p>
+                A pesar de su juventud, Gordon ha demostrado personalidad y carácter
+                en partidos importantes. Su estilo dinámico encaja perfectamente con
+                la filosofía ofensiva del FC Barcelona.
+            </p>
+
+            <h3>¿Por qué sería un gran fichaje?</h3>
+
+            <ul>
+                <li>Gran velocidad y capacidad de desequilibrio.</li>
+                <li>Ayuda a romper defensas cerradas.</li>
+                <li>Tiene mucha proyección a futuro.</li>
+                <li>Presiona constantemente al rival.</li>
+                <li>Encaja con el estilo ofensivo del Barça.</li>
+            </ul>
+
+            <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?q=80&w=1200&auto=format&fit=crop"
+            alt="Jugador de fútbol">
+
+        </section>
+
+        <section id="julian">
+
+            <h2>La posible llegada de Julián Álvarez</h2>
+
+            <p>
+                Julián Álvarez es considerado uno de los delanteros más completos
+                de la actualidad. El jugador argentino ha demostrado su calidad
+                tanto en clubes importantes como con la selección argentina.
+            </p>
+
+            <p>
+                Gracias a su inteligencia, movilidad y capacidad goleadora,
+                muchos aficionados creen que sería el delantero ideal para el Barcelona.
+            </p>
+
+            <h3>Razones por las que sería un fichaje espectacular</h3>
+
+            <ul>
+                <li>Gran capacidad para marcar goles.</li>
+                <li>Excelente presión alta.</li>
+                <li>Versatilidad ofensiva.</li>
+                <li>Mentalidad competitiva y humilde.</li>
+                <li>Gran conexión con jugadores jóvenes.</li>
+            </ul>
+
+            <p>
+                Julián puede jugar como delantero centro, segundo atacante o incluso
+                por las bandas. Esa versatilidad sería muy importante para el equipo.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1556056504-5c7696c4c28d?q=80&w=1200&auto=format&fit=crop"
+            alt="Balón de fútbol">
+
+        </section>
+
+        <section>
+
+            <h2>¿Cómo cambiaría el Barcelona con estos fichajes?</h2>
+
+            <p>
+                Si el Barcelona lograra fichar tanto a Gordon como a Julián Álvarez,
+                el equipo tendría un ataque mucho más rápido, moderno y peligroso.
+            </p>
+
+            <p>
+                Gordon aportaría velocidad por las bandas, mientras que Julián
+                ofrecería goles, movilidad y mucha presión ofensiva.
+            </p>
+
+            <p>
+                Además, ambos representan juventud y compromiso, algo muy importante
+                para construir un proyecto competitivo a largo plazo.
+            </p>
+
+        </section>
+
+        <section id="reflexion">
+
+            <h2>Reflexión ética</h2>
+
+            <p>
+                La creación de esta página me permitió reflexionar sobre cómo el fútbol
+                influye en millones de personas alrededor del mundo. Más allá de ser un deporte,
+                el fútbol representa pasión, disciplina y trabajo en equipo.
+            </p>
+
+            <p>
+                También comprendí la importancia de compartir información respetando los
+                derechos de autor y utilizando recursos con licencia libre.
+            </p>
+
+            <p>
+                Publicar contenido bajo licencias abiertas permite que más personas puedan
+                aprender, compartir información y expresarse de manera ética y responsable.
+            </p>
+
+            <div class="licencia">
+                <h3>Licencia Creative Commons</h3>
+
+                <p>
+                    Este sitio está publicado bajo la licencia
+                    Creative Commons CC BY-SA 4.0
+                </p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <footer>
+
+        <p>
+            Página creada con fines educativos | FC Barcelona 2026
+        </p>
+
+        <p>
+            Imágenes obtenidas de Unsplash y recursos gratuitos.
+        </p>
+
+    </footer>
+
+</body>
+</html>
